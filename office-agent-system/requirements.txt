@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+openai
+pandas
+sqlalchemy
+python-dotenv
+pydantic
+requests
+apscheduler
